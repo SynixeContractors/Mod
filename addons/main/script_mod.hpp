@@ -1,4 +1,4 @@
-#define MAINPREFIX x
+#define MAINPREFIX s
 #define PREFIX synixe
 
 #include "script_version.hpp"

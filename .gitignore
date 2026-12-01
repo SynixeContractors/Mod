@@ -7,3 +7,4 @@ target/
 utils/**/*.txt
 *.hemttprivatekey
 *.biprivatekey
+synixe_x64.dll

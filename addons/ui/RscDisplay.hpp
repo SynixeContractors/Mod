@@ -91,7 +91,7 @@ class RscDisplayStart: RscStandardDisplay {
         class LoadingStart: RscControlsGroup {
             class controls {
                 class Logo: RscPictureKeepAspect {
-                    text = "\x\synixe\addons\main\ui\synixe_ca.paa";
+                    text = "\s\synixe\addons\main\ui\synixe_ca.paa";
                     onLoad = "";
                 };
             };
