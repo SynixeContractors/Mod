@@ -16,7 +16,7 @@
 
 params ["_groups"];
 
-if !(_groups isEqualTypeAll grpNull) exitWith {
+if (_groups isNotEqualTo [] && {!(_groups isEqualTypeAll grpNull)}) exitWith {
     ERROR_MSG("countAlive input only allows groups, detected unit.");
 };
 

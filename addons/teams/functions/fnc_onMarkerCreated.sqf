@@ -5,7 +5,7 @@ params ["_marker"];
 private _text = markerText _marker;
 if (
     _text isEqualTo (name player) ||
-    {(_text regexFind [format [PERSON_MARKER_REGEX, name player]]) isNotEqualTo []}
+    {([_text, name player] call EFUNC(common,markerRoles)) isNotEqualTo []}
 ) then {
     switch (markerColor _marker) do {
         case "ColorRed": {

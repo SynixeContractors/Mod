@@ -39,7 +39,6 @@
 #define QITEM(name) QUOTE(ITEM(name))
 
 // Regex
-#define PERSON_MARKER_REGEX "%1 \(([^,]+)(?:,\s*([^,\)]+))*\)"
 
 // CBA XEH
 #define XEH class EventHandlers { \

@@ -10,8 +10,12 @@ private _roles = [_unit] call EFUNC(common,findRoles);
 private _suppressorAllowed = missionNamespace getVariable ["crate_client_gear_suppressors_allowed", true];
 if !(_suppressorAllowed) then {
     {
-        if (_x select 0 != "") then {
-            _unauthorized pushBackUnique format ["%1 Suppressor", _x#1];
+        _x params ["_items", "_slot"];
+        private _muzzle = _items param [0, ""];
+        // Muzzle brakes and flash hiders don't reduce the sound of firing
+        private _audible = configFile >> "CfgWeapons" >> _muzzle >> "ItemInfo" >> "AmmoCoef" >> "audibleFire";
+        if (_muzzle != "" && {isNumber _audible} && {getNumber _audible < 1}) then {
+            _unauthorized pushBackUnique format ["%1 Suppressor", _slot];
         };
     } forEach [
         [primaryWeaponItems _unit, "Primary Weapon"],

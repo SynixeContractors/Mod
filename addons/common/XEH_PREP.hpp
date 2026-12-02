@@ -3,6 +3,7 @@ PREP(browser);
 PREP(createPlayerMarker);
 PREP(findRoles);
 PREP(initDisplayDiary);
+PREP(markerRoles);
 PREP(modal);
 PREP(onModalClose);
 PREP(onModalOpen);
